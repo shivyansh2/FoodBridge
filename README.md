@@ -1,4 +1,5 @@
 # FoodBridge
+<<<<<<< HEAD
 
 **Rescuing surplus food. Connecting communities. Reducing waste.**
 
@@ -44,3 +45,6 @@ Currently in Stage 2: Repository and development environment setup.
 ## License
 
 MIT
+=======
+A production-grade surplus food rescue and delivery coordination platform connecting food donors, NGOs, and volunteers through location-based matching and real-time delivery tracking.
+>>>>>>> origin/main
