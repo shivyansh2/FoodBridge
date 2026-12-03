@@ -1,5 +1,4 @@
 # FoodBridge
-<<<<<<< HEAD
 
 **Rescuing surplus food. Connecting communities. Reducing waste.**
 
@@ -40,11 +39,8 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 
 ## Project Status
 
-Currently in Stage 2: Repository and development environment setup.
+Stage 2: Repository, development environment, and shared TypeScript package setup.
 
 ## License
 
 MIT
-=======
-A production-grade surplus food rescue and delivery coordination platform connecting food donors, NGOs, and volunteers through location-based matching and real-time delivery tracking.
->>>>>>> origin/main
