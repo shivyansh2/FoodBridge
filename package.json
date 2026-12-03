@@ -1,0 +1,22 @@
+{
+  "name": "foodbridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Food rescue and delivery coordination platform",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "devDependencies": {
+    "turbo": "^2.11.13",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
