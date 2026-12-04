@@ -4,11 +4,11 @@
   "private": true,
   "description": "Food rescue and delivery coordination platform",
   "scripts": {
-    "dev": "turbo run dev --parallel",
-    "build": "turbo run build",
-    "lint": "turbo run lint",
-    "typecheck": "turbo run typecheck",
-    "test": "turbo run test"
+    "dev:all": "pnpm -r --parallel --if-present dev",
+    "build:all": "pnpm -r --if-present build",
+    "lint:all": "pnpm -r --if-present lint",
+    "typecheck:all": "pnpm -r --if-present typecheck",
+    "test:all": "pnpm -r --if-present test"
   },
   "packageManager": "pnpm@12.26.0",
   "devDependencies": {

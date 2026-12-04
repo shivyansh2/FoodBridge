@@ -1,4 +1,4 @@
-# FoodBridge
+﻿# FoodBridge
 
 **Rescuing surplus food. Connecting communities. Reducing waste.**
 
@@ -39,7 +39,16 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 
 ## Project Status
 
-Stage 2: Repository, development environment, and shared TypeScript package setup.
+### Stage 1: Project Planning
+- Defined project goals, user roles, workflows, and technology stack.
+
+### Stage 2: Monorepo and Backend Foundation
+- Configured pnpm workspaces and Turborepo.
+- Created the shared TypeScript package.
+- Initialized the Express API using TypeScript.
+- Added the API health-check endpoint.
+- Added automated API tests using Vitest and Supertest.
+- Verified API typechecking, production build, and live HTTP response.
 
 ## License
 
