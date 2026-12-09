@@ -47,7 +47,12 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 - Created the shared TypeScript package.
 - Initialized the Express API using TypeScript.
 - Added the API health-check endpoint.
-- Added automated API tests using Vitest and Supertest.
+- - Added automated API tests using Vitest and Supertest.
+- Implemented a reusable custom AppError class.
+- Added centralized Express error-handling middleware.
+- Added structured HTTP error responses.
+- Prevented unexpected internal error details from reaching API clients.
+- Added tests for custom 404 and unexpected 500 responses.
 - Verified API typechecking, production build, and live HTTP response.
 
 ## License

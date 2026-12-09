@@ -1,4 +1,5 @@
 ﻿import express, { type Express } from "express";
+import { errorHandler } from "./errors/error-handler.js";
 
 const app: Express = express();
 
@@ -12,5 +13,8 @@ app.get("/api/health", (_req, res) => {
     timestamp: new Date().toISOString(),
   });
 });
+
+// Error handling must be registered after routes.
+app.use(errorHandler);
 
 export default app;
