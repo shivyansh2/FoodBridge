@@ -1,18 +1,20 @@
 ﻿import app from "./app.js";
+import { env } from "./config/env.js";
 
-const PORT = Number(process.env.PORT) || 4000;
-
-const server = app.listen(PORT, () => {
-  console.log(`FoodBridge API running at http://localhost:${PORT}`);
+const server = app.listen(env.PORT, () => {
+  console.log(
+    `FoodBridge API running in ${env.NODE_ENV} mode on port ${env.PORT}`
+  );
 });
 
-const shutdown = () => {
-  console.log("Shutting down FoodBridge API...");
+const shutdown = (signal: string) => {
+  console.log(`${signal} received. Shutting down gracefully...`);
 
   server.close(() => {
+    console.log("FoodBridge API server closed.");
     process.exit(0);
   });
 };
 
-process.on("SIGINT", shutdown);
-process.on("SIGTERM", shutdown);
+process.on("SIGINT", () => shutdown("SIGINT"));
+process.on("SIGTERM", () => shutdown("SIGTERM"));

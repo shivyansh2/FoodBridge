@@ -21,6 +21,13 @@ All notable changes to FoodBridge will be documented here.
 - Safe handling of unexpected internal errors.
 - Automated tests for custom 404 and unexpected 500 responses.
 - Day 04 development progress documentation.
+- Environment configuration using dotenv.
+- Zod-based environment variable validation.
+- API environment schema and centralized configuration module.
+- `.env.example` template for API setup.
+- Git ignore rules protecting real environment files.
+- Automated environment configuration tests.
+- Day 05 development progress documentation.
 
 ### Verified
 - Shared package tests: 4 passed.
@@ -34,3 +41,12 @@ All notable changes to FoodBridge will be documented here.
 - Production build: passed.
 - Custom 404 error response: verified.
 - Unexpected 500 error response: verified without exposing internal details.
+- Environment schema tests: 5 passed.
+- Complete workspace tests: 12 passed.
+- Workspace TypeScript validation: passed.
+- Workspace production build: passed.
+- Invalid PORT configuration: rejected successfully.
+- Invalid NODE_ENV configuration: rejected successfully.
+- Normal API startup with validated environment: verified.
+- Live API health endpoint: verified successfully.
+- Real `.env` file ignored by Git; `.env.example` available for commit.

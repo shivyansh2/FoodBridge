@@ -43,17 +43,24 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 - Defined project goals, user roles, workflows, and technology stack.
 
 ### Stage 2: Monorepo and Backend Foundation
+
 - Configured pnpm workspaces and Turborepo.
 - Created the shared TypeScript package.
 - Initialized the Express API using TypeScript.
 - Added the API health-check endpoint.
-- - Added automated API tests using Vitest and Supertest.
+- Added automated API tests using Vitest and Supertest.
 - Implemented a reusable custom AppError class.
 - Added centralized Express error-handling middleware.
 - Added structured HTTP error responses.
 - Prevented unexpected internal error details from reaching API clients.
 - Added tests for custom 404 and unexpected 500 responses.
-- Verified API typechecking, production build, and live HTTP response.
+- Configured environment variables using dotenv.
+- Added Zod-based environment validation.
+- Created `.env.example` for environment setup documentation.
+- Protected real `.env` files using `.gitignore`.
+- Added automated environment configuration tests.
+- Verified invalid environment values are rejected at startup.
+- Verified API typechecking, production build, tests, and live HTTP response.
 
 ## License
 
