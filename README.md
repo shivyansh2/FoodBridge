@@ -60,6 +60,7 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 - Protected real `.env` files using `.gitignore`.
 - Added automated environment configuration tests.
 - Verified invalid environment values are rejected at startup.
+- .
 - Verified API typechecking, production build, tests, and live HTTP response.
 
 ## License
