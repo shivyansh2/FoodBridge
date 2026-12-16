@@ -28,7 +28,23 @@ All notable changes to FoodBridge will be documented here.
 - Git ignore rules protecting real environment files.
 - Automated environment configuration tests.
 - Day 05 development progress documentation.
+## [Unreleased]
 
+### Added — Day 06
+- Added PostgreSQL 17 and PostGIS 3.5 using Docker Compose.
+- Added persistent PostgreSQL storage.
+- Integrated Drizzle ORM and postgres.js into the API.
+- Added Drizzle Kit migration configuration and scripts.
+- Added database URL environment validation.
+- Created the initial users table with role and account status enums.
+- Generated and applied the initial database migration.
+- Added PostgreSQL, PostGIS, and users schema integration tests.
+- Added Day 06 development progress documentation.
+
+### Tests
+- 16 tests passing across API and shared packages.
+- TypeScript checks passing.
+- Production builds passing.
 ### Verified
 - Shared package tests: 4 passed.
 - API automated tests: 1 passed.

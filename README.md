@@ -62,6 +62,16 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 - Verified invalid environment values are rejected at startup.
 - Verified API typechecking, production build, tests, and live HTTP response.
 
+### Day 06 — PostgreSQL, PostGIS & Drizzle ORM
+
+- PostgreSQL 17 and PostGIS 3.5 configured with Docker Compose.
+- Drizzle ORM integrated with the Express API.
+- Initial users schema and migration created.
+- Database connection and schema integration tests added.
+- All 16 project tests passing.
+- TypeScript checks and production builds passing.
+
+Status: Completed
 ## License
 
 MIT
