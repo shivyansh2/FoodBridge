@@ -40,6 +40,7 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 ## Project Status
 
 ### Stage 1: Project Planning
+
 - Defined project goals, user roles, workflows, and technology stack.
 
 ### Stage 2: Monorepo and Backend Foundation
@@ -71,7 +72,24 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 - All 16 project tests passing.
 - TypeScript checks and production builds passing.
 
-Status: Completed
+**Status: Completed**
+
+### Day 07 — Database Schema Engineering
+
+- Created the organizations table using Drizzle ORM.
+- Implemented one-to-one relationship between users and organizations.
+- Added UUID primary key and user foreign key.
+- Added unique constraint on organization user IDs.
+- Configured `ON DELETE CASCADE` for referential integrity.
+- Generated and applied the organizations database migration.
+- Verified PostgreSQL table structure, indexes, and foreign-key constraints.
+- Added automated tests for unique constraints and foreign-key integrity.
+- Added automated cascade deletion test.
+- Verified TypeScript typechecking and production build.
+- All 19 project tests passing (15 API + 4 shared).
+
+**Status: Completed**
+
 ## License
 
 MIT

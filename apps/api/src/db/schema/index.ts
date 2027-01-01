@@ -1,9 +1,13 @@
 
-import { pgEnum ,pgTable,
+  import {
+  pgEnum,
+  pgTable,
   uuid,
   varchar,
   timestamp,
-  uniqueIndex, } from "drizzle-orm/pg-core";
+  uniqueIndex,
+  text,
+} from "drizzle-orm/pg-core";
 
 export const userRoleEnum = pgEnum("user_role", [
   "DONOR",
@@ -60,6 +64,36 @@ export const users = pgTable(
     uniqueIndex("users_email_unique").on(table.email),
   ],
 );
+export const organizations = pgTable(
+  "organizations",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
 
+    userId: uuid("user_id")
+      .notNull()
+      .unique()
+      .references(() => users.id, {
+        onDelete: "cascade",
+      }),
+
+    name: varchar("name", { length: 150 }).notNull(),
+
+    description: text("description"),
+
+    createdAt: timestamp("created_at", {
+      withTimezone: true,
+    })
+      .notNull()
+      .defaultNow(),
+
+    updatedAt: timestamp("updated_at", {
+      withTimezone: true,
+    })
+      .notNull()
+      .defaultNow(),
+  },
+);
 export type User = typeof users.$inferSelect;
 export type NewUser = typeof users.$inferInsert;
+export type Organization = typeof organizations.$inferSelect;
+export type NewOrganization = typeof organizations.$inferInsert;
