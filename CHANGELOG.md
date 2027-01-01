@@ -2,7 +2,17 @@
 
 All notable changes to FoodBridge will be documented here.
 
+
 ## [Unreleased]
+
+### Added
+- Donor profile schema with business type, contact information, and capacity validation.
+- NGO profile schema with registration number, contact information, and beneficiary count.
+- Unique organization-to-profile constraints and cascading foreign keys.
+- PostgreSQL CHECK constraints for non-negative donor capacity and NGO beneficiary count.
+- Drizzle migrations for donor and NGO profile tables.
+- Automated database integrity tests covering profile creation, uniqueness, foreign keys, validation, and cascading deletion.
+
 
 ### Day 07 — Database Schema Engineering
 

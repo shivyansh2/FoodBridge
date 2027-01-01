@@ -89,7 +89,26 @@ FoodBridge is being developed step by step, with testing, documentation, and dai
 - All 19 project tests passing (15 API + 4 shared).
 
 **Status: Completed**
+### Day 08 — Donor and NGO Profile Schemas
 
+- Added donor business type enum and donor profiles table.
+- Added NGO profiles table with registration number and contact information.
+- Implemented one-to-one relationships between organizations and their respective profiles.
+- Added unique organization constraints to prevent duplicate profiles.
+- Configured cascading deletion for donor and NGO profiles.
+- Added database CHECK constraints to prevent negative donor capacity and NGO beneficiary counts.
+- Generated and applied Drizzle migrations for both profile tables.
+- Added automated database integrity tests for donor and NGO profiles.
+- Verified foreign keys, unique constraints, and cascading deletion.
+
+**Verification:**
+- API tests: 25 passed.
+- Shared package tests: 4 passed.
+- Total: 29 tests passed.
+- TypeScript typechecking: Passed.
+- Production build: Passed.
+
+**Status: Completed**
 ## License
 
 MIT

@@ -15,6 +15,20 @@
       "when": 1798817143029,
       "tag": "0001_kind_famine",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798818713697,
+      "tag": "0002_dapper_micromax",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798820051136,
+      "tag": "0003_chemical_blacklash",
+      "breakpoints": true
     }
   ]
 }
